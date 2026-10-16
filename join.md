@@ -171,7 +171,7 @@ description: 'Opportunities for prospective Master''s and PhD students to conduc
 
             <a
               class="btn"
-              href="https://www.unlv.edu/graduatecollege/career"
+              href="https://www.unlv.edu/graduatecollege/ga"
               target="_blank"
               rel="noopener noreferrer"
             >
